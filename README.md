@@ -86,7 +86,7 @@ Safety on construction sites is **critical** and regulated by labor standards. T
 ### 1️⃣ Clone the repository and create a virtual environment
 
 ```bash
-git clone https://github.com/seu-usuario/ppe-detector-yolo.git
+git clone https://github.com/oalvarobraz/ppe-detector-yolo.git
 cd ppe-detector-yolo
 python -m venv .venv
 source .venv/bin/activate      # Linux/Mac
